@@ -1,0 +1,9 @@
+# Fotos y videos personales: nunca al repositorio
+entrada/
+trabajo/
+salida/
+__pycache__/
+descarga/
+previo/
+corregido/
+libro/
